@@ -1,0 +1,4 @@
+{"timestamp": 1776444701.4034767, "strategy": "Sequential", "training_time_sec": 1.69, "inference_latency_ms": 153.22, "memory_efficiency_idx": 1.0}
+{"timestamp": 1776444701.6498852, "strategy": "Data-Level", "training_time_sec": 0.24, "inference_latency_ms": 80.74, "memory_efficiency_idx": 1.5}
+{"timestamp": 1776444702.5239453, "strategy": "Algorithm-Level", "training_time_sec": 0.87, "inference_latency_ms": 79.29, "memory_efficiency_idx": 1.3}
+{"timestamp": 1776444704.0750945, "strategy": "Hybrid-Framework", "training_time_sec": 0.44, "inference_latency_ms": 211.5, "memory_efficiency_idx": 2.3}
