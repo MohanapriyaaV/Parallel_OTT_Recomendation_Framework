@@ -37,6 +37,9 @@ while True:
             if data:
                 df = pd.DataFrame(data)
                 
+                # Keep only the most recent run for each strategy so Streamlit doesn't sum history
+                df_chart = df.drop_duplicates(subset=['strategy'], keep='last')
+                
                 with placeholder.container():
                     
                     st.subheader("⚡ Latest Performance")
@@ -54,14 +57,14 @@ while True:
                     
                     with c1:
                         st.markdown("**Model Training Time (Lower is Better)**")
-                        st.bar_chart(df.set_index("strategy")["training_time_sec"], color="#ff4b4b")
+                        st.bar_chart(df_chart.set_index("strategy")["training_time_sec"], color="#ff4b4b")
                         
                     with c2:
                         st.markdown("**Inference Latency (Lower is Better)**")
-                        st.bar_chart(df.set_index("strategy")["inference_latency_ms"], color="#45b6fe")
+                        st.bar_chart(df_chart.set_index("strategy")["inference_latency_ms"], color="#45b6fe")
                         
                     st.markdown("**Memory Utilization Ratio (Higher is Better)**")
-                    st.bar_chart(df.set_index("strategy")["memory_efficiency_idx"], color="#00ff00")
+                    st.bar_chart(df_chart.set_index("strategy")["memory_efficiency_idx"], color="#00ff00")
                     
         except Exception as e:
             placeholder.error(f"Error parsing metrics: {e}")

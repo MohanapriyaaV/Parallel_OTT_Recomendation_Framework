@@ -2,3 +2,11 @@
 {"timestamp": 1776444701.6498852, "strategy": "Data-Level", "training_time_sec": 0.24, "inference_latency_ms": 80.74, "memory_efficiency_idx": 1.5}
 {"timestamp": 1776444702.5239453, "strategy": "Algorithm-Level", "training_time_sec": 0.87, "inference_latency_ms": 79.29, "memory_efficiency_idx": 1.3}
 {"timestamp": 1776444704.0750945, "strategy": "Hybrid-Framework", "training_time_sec": 0.44, "inference_latency_ms": 211.5, "memory_efficiency_idx": 2.3}
+{"timestamp": 1776480549.2175975, "strategy": "Hybrid-Framework", "training_time_sec": 0.41, "inference_latency_ms": 50.91, "memory_efficiency_idx": 2.3}
+{"timestamp": 1776480550.1432297, "strategy": "Sequential", "training_time_sec": 1.7, "inference_latency_ms": 154.68, "memory_efficiency_idx": 1.0}
+{"timestamp": 1776480550.3879037, "strategy": "Data-Level", "training_time_sec": 0.24, "inference_latency_ms": 80.51, "memory_efficiency_idx": 1.5}
+{"timestamp": 1776480551.2705424, "strategy": "Algorithm-Level", "training_time_sec": 0.88, "inference_latency_ms": 80.08, "memory_efficiency_idx": 1.3}
+{"timestamp": 1776480701.7265317, "strategy": "Sequential", "training_time_sec": 1.69, "inference_latency_ms": 153.18, "memory_efficiency_idx": 1.0}
+{"timestamp": 1776480701.9768581, "strategy": "Data-Level", "training_time_sec": 0.25, "inference_latency_ms": 81.93, "memory_efficiency_idx": 1.5}
+{"timestamp": 1776480702.8570638, "strategy": "Algorithm-Level", "training_time_sec": 0.88, "inference_latency_ms": 79.8, "memory_efficiency_idx": 1.3}
+{"timestamp": 1776480705.485785, "strategy": "Hybrid-Framework", "training_time_sec": 0.41, "inference_latency_ms": 51.56, "memory_efficiency_idx": 2.3}
